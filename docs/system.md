@@ -62,7 +62,7 @@ No backend. `contact-form.tsx` is a controlled form (`name`, `email`, `message` 
 ## Assets (`public/`)
 
 - `images/carl-mayorga.jpg` — headshot, used in `hero.tsx` (both the desktop split-hero photo and the mobile avatar)
-- `images/password-manager.png`, `images/personal-finance.png` — **real screenshots** captured from the two live project URLs via a one-off Playwright script (not checked into the repo; see below to regenerate)
+- `images/password-manager.png`, `images/personal-finance.png` — **real screenshots** captured from the two live project URLs via a one-off Playwright script (checked into the repo; see below to regenerate)
 - `resume.pdf` — Carl's CV, linked from the nav, footer, and hero
 
 To regenerate the project screenshots after either live app's UI changes, run a Playwright script that navigates to each URL and calls `page.screenshot()` into `public/images/`. There's no npm script for this since it's a rare, manual operation — see git history / conversation log for the exact script used.

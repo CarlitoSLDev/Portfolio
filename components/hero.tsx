@@ -15,6 +15,7 @@ export function Hero() {
               alt="Carl Anthony Mayorga"
               width={80}
               height={80}
+              quality={90}
               className="h-full w-full object-cover object-[50%_18%]"
               priority
             />
@@ -52,6 +53,7 @@ export function Hero() {
               alt="Carl Anthony Mayorga"
               fill
               sizes="384px"
+              quality={90}
               className="object-cover object-[50%_18%]"
               priority
             />

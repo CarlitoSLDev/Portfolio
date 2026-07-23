@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
     root: __dirname,
   },
   devIndicators: false,
+  images: {
+    qualities: [75, 90],
+  },
 };
 
 export default nextConfig;
